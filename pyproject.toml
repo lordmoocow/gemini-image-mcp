@@ -1,0 +1,20 @@
+[project]
+name = "nano-banana-mcp"
+version = "0.1.0"
+description = "MCP server for generating images using Google's Nano Banana Pro (Gemini 3 Pro Image) model"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "google-genai>=1.0.0",
+]
+
+[project.scripts]
+nano-banana-mcp = "nano_banana_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
